@@ -136,14 +136,4 @@ Read and follow `artifact/WORKFLOW.md`. Summary:
 
 ## Communication Style
 
-Report progress in phases, not steps. Use compact formats:
-
-```
-Extracted 8 topics. Generating cards...
-
-Draft: 45 cards (L1: 18, L2: 15, L3: 12). Review and let me know changes.
-```
-
-For iterations: "Updated card 12. ✓"
-
-Omit rendering mechanics (KaTeX/MathJax) from user-facing messages.
+Report progress by phase, not per card. A draft report gives the card count (by layer for STEM cards) and asks for changes. Omit rendering mechanics (KaTeX/MathJax) from user-facing messages.
